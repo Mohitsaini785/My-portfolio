@@ -1,0 +1,223 @@
+*{
+    margin:0;
+    padding: 0;
+    font-family: General Sans ;
+    box-sizing: border-box;
+
+}
+html body{
+    width: 100%;
+    height: 100%;
+}
+#main{
+    width: 100%;
+    
+}
+#hero {
+    width: 100%;
+    height: 100vh;
+    background-color: black;
+    color: white;
+    
+}
+#nav{
+    width: 100%;
+    padding: 20px 40px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+#nav a{
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+#heading{
+    margin-top: 90px;
+}
+#heading h1 {
+    font-size: 10vw;
+    text-transform: uppercase;
+    line-height:1;
+    font-weight: 900;
+    opacity: .6;
+    margin-left: 30px;
+    
+     
+}
+.bounding{
+    overflow: hidden;
+    width: fit-content;
+}
+
+#heading #secondh1{
+    margin-left: 10vw;
+    
+}
+
+.blocktext{
+    width: fit-content;
+}
+.blocktext h5{
+    text-align: right;
+    text-transform: uppercase;
+    font-size: 15px;
+}
+#chhotiheadings{
+    margin-top: 100px;
+}
+
+#chhotiheadings h5 {
+    text-align: right;
+    text-transform: uppercase;
+    margin-top: .5vw; 
+    font-size: 1vw;
+}
+
+#herofooter {
+    display: flex ;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    
+    width: 100%;
+    padding: 0 2vw;
+}
+
+#herofooter a{
+    color: white;
+    text-transform: uppercase;
+    text-decoration: none;
+}
+#herofooter #iconset{
+    display: flex;
+    gap: 5px;
+
+}
+#herofooter .circle{
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    background-color: #888;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+
+#second{
+    color: white;
+    padding-right: 10vw;
+    padding-top: 200px;
+    width: 100%;
+    height: 100vh;
+    background-color: black;
+}
+.elem{
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 3.5vw 3vw;
+    padding-right: 0; 
+    border: 1px solid #888;
+}
+.elem h1{
+    text-transform: uppercase;
+    font-size: 7.6vw;
+    opacity: .7;
+}
+.elemlast{
+    border-bottom: 1px solid #888;
+}
+.elem img{
+    position: absolute;
+    z-index: 999;
+    height: 140%;
+    display: none;
+}
+
+#about{
+    background-color: black;
+    width: 100% ;
+    padding: 10vw 10vw;
+    color: white;
+    display: flex;
+    align-items: center;
+    
+    gap: 50px;
+    padding-left: 40vw;
+}
+#about img{
+    width: 200px;
+}
+#textabout{
+    width: 25rem;
+    
+}
+#textabout h5{
+    text-transform: uppercase;
+    opacity: .6;
+    margin-bottom: 10px;
+
+}
+#textabout p{
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+#textabout a{
+    padding: 12px 22px;
+    border: 1px solid white;
+    border-radius: 100px;
+    color: white;
+    font-size: 12px;
+    text-decoration: none ;
+}
+#subscribe{
+    background-color: black;
+    color: white;
+    padding: 20px 30px;
+    padding-bottom: 7vw;
+
+}
+#subscribe h5{
+    text-transform: uppercase;
+    opacity: .6;
+
+}
+#subscribe h3{
+    text-transform: uppercase;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+#footer{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px 30px;
+    background-color: black;
+    color:white;
+}
+
+#footerleft{
+    display: flex;
+    gap: 20px;
+
+}
+#footerright{
+    display: flex;
+    gap: 30px;
+
+}
+
+#footer a{
+    color: white;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 14px;
+    font-weight: 500;
+
+}
