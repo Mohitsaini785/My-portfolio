@@ -96,3 +96,74 @@ if (window.innerWidth > 768) {
 }
 
 firstPageAnim();
+
+// Interactive Full-screen Menu Controller
+const menuOpen = document.querySelector("#menu-open");
+const menuClose = document.querySelector("#menu-close");
+
+if (menuOpen && menuClose) {
+  // GSAP Menu Timelines
+  menuOpen.addEventListener("click", function() {
+    // 1. Slide overlay down
+    gsap.to("#menu-overlay", { 
+      y: "0%", 
+      duration: 0.8, 
+      ease: "power4.inOut" 
+    });
+    
+    // 2. Animate navigation links sliding up
+    gsap.fromTo(".menu-link", 
+      { y: "100%" }, 
+      { 
+        y: "0%", 
+        duration: 0.8, 
+        stagger: 0.1, 
+        ease: "power3.out", 
+        delay: 0.2 
+      }
+    );
+    
+    // 3. Fade in social links at the bottom
+    gsap.fromTo("#menu-footer a", 
+      { opacity: 0, y: 15 }, 
+      { 
+        opacity: 1, 
+        y: 0, 
+        duration: 0.6, 
+        stagger: 0.08, 
+        ease: "power2.out", 
+        delay: 0.5 
+      }
+    );
+  });
+
+  menuClose.addEventListener("click", function() {
+    // Slide overlay back up
+    gsap.to("#menu-overlay", { 
+      y: "-100%", 
+      duration: 0.8, 
+      ease: "power4.inOut" 
+    });
+  });
+
+  // Handle menu link clicks with Locomotive Scroll smooth scrolling
+  document.querySelectorAll(".menu-link").forEach(link => {
+    link.addEventListener("click", function(e) {
+      e.preventDefault();
+      const targetId = this.getAttribute("href");
+      const targetElem = document.querySelector(targetId);
+      
+      // Slide overlay up and then scroll to the element
+      gsap.to("#menu-overlay", { 
+        y: "-100%", 
+        duration: 0.8, 
+        ease: "power4.inOut",
+        onComplete: () => {
+          if (targetElem && scroll) {
+            scroll.scrollTo(targetElem);
+          }
+        }
+      });
+    });
+  });
+}
