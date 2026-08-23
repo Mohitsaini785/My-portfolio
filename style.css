@@ -256,3 +256,153 @@ html, body {
     color: #fff;
     text-decoration: none;
 }
+
+/* Responsive Mobile Styles */
+@media (max-width: 768px) {
+    #minicircle {
+        display: none !important;
+    }
+
+    #nav {
+        padding: 15px 20px;
+    }
+
+    #nav a {
+        font-size: 16px;
+    }
+
+    #nav h4 {
+        font-size: 14px;
+    }
+
+    #heading {
+        margin-top: 50px;
+    }
+
+    #heading h1 {
+        font-size: 12vw;
+        margin-left: 15px;
+    }
+
+    #heading #secondh1 {
+        margin-left: 20px;
+    }
+
+    .blocktext {
+        align-items: flex-start;
+        padding-left: 15px;
+    }
+
+    .blocktext h5 {
+        text-align: left !important;
+        font-size: 12px;
+    }
+
+    #chhotiheadings {
+        margin-top: 50px;
+        padding-right: 15px;
+        align-items: flex-start;
+        padding-left: 15px;
+    }
+
+    #chhotiheadings h5 {
+        font-size: 12px;
+        text-align: left;
+        margin-top: 5px;
+    }
+
+    #herofooter {
+        position: relative;
+        margin-top: 60px;
+        bottom: auto;
+        padding: 0 15px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    #herofooter a {
+        font-size: 12px;
+    }
+
+    #second {
+        padding-top: 80px;
+        padding-right: 0;
+        min-height: auto;
+    }
+
+    .elem {
+        padding: 25px 15px;
+    }
+
+    .elem h1 {
+        font-size: 9vw;
+    }
+
+    .elem h5 {
+        font-size: 12px;
+    }
+
+    .elem img {
+        display: none !important; /* Touch/mobile screens do not support hover image follow */
+    }
+
+    #about {
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+        padding: 60px 15px;
+        padding-left: 15px;
+    }
+
+    #about img {
+        width: 150px;
+    }
+
+    #textabout {
+        width: 100%;
+        max-width: 100%;
+        text-align: center;
+    }
+
+    #textabout h5 {
+        font-size: 12px;
+    }
+
+    #textabout p {
+        font-size: 14px;
+        margin-bottom: 20px;
+    }
+
+    #textabout a {
+        display: inline-block;
+        font-size: 11px;
+        padding: 10px 20px;
+    }
+
+    #subscribe {
+        padding: 40px 15px;
+    }
+
+    #subscribe h3 {
+        font-size: 16px;
+    }
+
+    #footer {
+        flex-direction: column;
+        gap: 20px;
+        align-items: center;
+        text-align: center;
+        padding: 30px 15px;
+    }
+
+    #footerleft, #footerright {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    #footer a {
+        font-size: 12px;
+    }
+}
